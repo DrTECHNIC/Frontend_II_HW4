@@ -31,7 +31,7 @@ export default function Modal({ params }: {
                 {image && (
                     <img src={image} alt="" className="page-image" />
                 )}
-                <h2 className="page-title">
+                <h2 className="page-title whitespace-pre-line">
                     {news.text}
                 </h2>
                 <p className="page-date">

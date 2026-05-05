@@ -24,7 +24,7 @@ export default async function NewsPage({ params }: {
                 {image && (
                     <img src={image} alt="" className="page-image" />
                 )}
-                <h1 className="page-title">
+                <h1 className="page-title whitespace-pre-line">
                     {news.text}
                 </h1>
                 <p className="page-date">

@@ -31,11 +31,11 @@ export default function Home() {
                                     <p className="card-type">
                                         {item.type}
                                     </p>
-                                    <h3 className="card-title">
+                                    <h3 className="card-title whitespace-pre-line">
                                         {item.text}
                                     </h3>
                                     <p className="card-date">
-                                        {new Date(item.date * 1000).toLocaleDateString()}
+                                        {new Date(item.date * 1000).toLocaleDateString("ru-RU")}
                                     </p>
                                 </div>
                             </div>
